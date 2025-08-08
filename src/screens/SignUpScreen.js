@@ -11,6 +11,7 @@ import {
 } from 'react-native';
 import { createUserWithEmailAndPassword, updateProfile } from 'firebase/auth';
 import { auth } from '../../config/config.firebase';
+import styles from './SignUpScreenStyles';
 
 export default function SignUpScreen({ navigation }) {
   const [name, setName] = useState('');
